@@ -1,0 +1,10 @@
+{
+  "name": "m3d1-chatbot-cli",
+  "version": "1.0.0",
+  "description": "M3D1 Chatbot CLI",
+  "main": "index.js",
+  "scripts": {
+    "env:start": "cp .env.example .env.local"
+  },
+  "type": "module"
+}
